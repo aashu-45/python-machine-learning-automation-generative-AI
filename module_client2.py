@@ -1,0 +1,15 @@
+import Arithematic as AR
+
+def main():
+    value1 = int(input("enter first number :"))
+    value2 = int(input("enter second number :"))
+
+    Ans = AR.addition(value1,value2)
+    print("Addition is : ",result)
+
+
+    Ans =AR.subtraction(value1,value2)
+    print("subtraction is : ",result)
+
+if __name =="__main__":
+    main()
